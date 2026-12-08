@@ -2,7 +2,7 @@
 
 Computational biology, cancer genomics, and protein and peptide informatics.
 
-[Website](https://yujuan-zhang.github.io) · [All repositories](https://github.com/yujuan-zhang?tab=repositories)
+[Website](https://yujuan-zhang.github.io) · [Google Scholar](https://scholar.google.com/citations?user=CdA1HhMAAAAJ&hl=en) · [All repositories](https://github.com/yujuan-zhang?tab=repositories)
 
 Projects are grouped by their main use. Topics provide additional ways to find projects by task and method. Forks, reference code and learning examples are marked separately.
 
@@ -23,7 +23,7 @@ Projects are grouped by their main use. Topics provide additional ways to find p
 
 | Repository | What it contains |
 | --- | --- |
-| [MSRHGNN-Prediction](https://github.com/yujuan-zhang/MSRHGNN-Prediction) | Graph-based training and evaluation for drug–disease association prediction. |
+| [MSRHGNN-Prediction](https://github.com/yujuan-zhang/MSRHGNN-Prediction) | **[Engineering Applications of Artificial Intelligence (2026)](https://doi.org/10.1016/j.engappai.2025.113217)** — Graph-based training and evaluation for drug–disease association prediction. |
 
 <a id="protein-peptide"></a>
 
@@ -31,10 +31,10 @@ Projects are grouped by their main use. Topics provide additional ways to find p
 
 | Repository | What it contains |
 | --- | --- |
-| [ProtLoc-mex1](https://github.com/yujuan-zhang/ProtLoc-mex1) | Protein localization prediction using amino-acid features and GO annotations, with saved random-forest models. |
-| [feature-representation-for-LLMs](https://github.com/yujuan-zhang/feature-representation-for-LLMs) | Protein language-model representations for localization prediction and interpretation. |
-| [ESM2_AMP-PPI](https://github.com/yujuan-zhang/ESM2_AMP-PPI) | ESM2-based antimicrobial peptide–protein interaction prediction. |
-| [ESM2_AMP-Ubiquitination](https://github.com/yujuan-zhang/ESM2_AMP-Ubiquitination) | ESM2-based prediction of lysine ubiquitination sites, with trained classifiers. |
+| [ProtLoc-mex1](https://github.com/yujuan-zhang/ProtLoc-mex1) | **[Journal of Computational Biophysics and Chemistry (2026)](https://doi.org/10.1142/S2737416525500322)** — Protein localization prediction using amino-acid features and GO annotations, with saved random-forest models. |
+| [feature-representation-for-LLMs](https://github.com/yujuan-zhang/feature-representation-for-LLMs) | **[Briefings in Bioinformatics (2024)](https://doi.org/10.1093/bib/bbad534)** — Protein language-model representations for localization prediction and interpretation. |
+| [ESM2_AMP-PPI](https://github.com/yujuan-zhang/ESM2_AMP-PPI) | **[Briefings in Bioinformatics (2025)](https://doi.org/10.1093/bib/bbaf434)** — ESM2-based antimicrobial peptide–protein interaction prediction. |
+| [ESM2_AMP-Ubiquitination](https://github.com/yujuan-zhang/ESM2_AMP-Ubiquitination) | **[PLOS Computational Biology (2025)](https://doi.org/10.1371/journal.pcbi.1013268)** — ESM2-based prediction of lysine ubiquitination sites, with trained classifiers. |
 
 **Resources and reference repositories**
 
