@@ -24,6 +24,7 @@ Projects are grouped by their main use. Topics provide additional ways to find p
 | Repository | What it contains |
 | --- | --- |
 | [MSRHGNN-Prediction](https://github.com/yujuan-zhang/MSRHGNN-Prediction) | **[Engineering Applications of Artificial Intelligence (2026)](https://doi.org/10.1016/j.engappai.2025.113217)** — Graph-based training and evaluation for drug–disease association prediction. |
+| [MBFGNK-PeptideTox](https://github.com/yujuan-zhang/MBFGNK-PeptideTox) | **[Journal of Chemical Information and Modeling (2026)](https://doi.org/10.1021/acs.jcim.6c02423)** — Multimodal peptide toxicity study: sequence data, training code and five-fold checkpoints. Precomputed feature and graph inputs are not included. |
 
 <a id="protein-peptide"></a>
 
